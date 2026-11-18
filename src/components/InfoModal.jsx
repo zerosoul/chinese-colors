@@ -168,9 +168,9 @@ export default function InfoModal({ closeModal, bgColor }) {
             </a>
           </span>
           <span>
-            高清壁纸大图：
-            <a href="//sinqi.tools/zh/unsplash" target="_blank">
-              Unsplash Wanderer
+            最新力作：
+            <a href="https://dongdongpark.com" target="_blank">
+              动动乐园（儿童体感游戏）
             </a>
           </span>
         </p>
