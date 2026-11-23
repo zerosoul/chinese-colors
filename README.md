@@ -1,5 +1,7 @@
 # <img src="demo/logo.png" alt="Logo" width="50"> Chinese Color
 
+> <a href="https://dongdongpark.com/en"><img src="src/assets/img/dongdongpark.png" alt="DongDong Park" width="20" align="top"></a> **The creator's latest work: [DongDong Park](https://dongdongpark.com/en)** · webcam motion games for kids, right in the browser
+
 > [中文文档](README.zh.md)
 
 [Chinese Color Cheatsheet](https://colors.ichuantong.cn)

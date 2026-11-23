@@ -1,5 +1,7 @@
 # <img src="demo/logo.png" alt="Logo" width="50"> 中国传统颜色在线手册
 
+> <a href="https://dongdongpark.com"><img src="src/assets/img/dongdongpark.png" alt="动动乐园" width="20" align="top"></a> **创作者的最新力作：[动动乐园](https://dongdongpark.com)** · 摄像头体感小游戏，打开浏览器就能玩
+
 [English Version](README.md)
 
 [访问地址](https://colors.ichuantong.cn)
