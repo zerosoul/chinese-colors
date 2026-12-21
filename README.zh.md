@@ -1,5 +1,26 @@
 # <img src="demo/logo.png" alt="Logo" width="50"> 中国传统颜色在线手册
 
+<table>
+  <tr>
+    <td width="250" align="center">
+      <a href="https://sass.huamiangan.ai/"><img src="demo/workaider.png" alt="WorkAider AI API 中转站：首充赠送 5 元额度" width="230"></a>
+    </td>
+    <td>
+      <sub>赞助商</sub>
+      <p><b><a href="https://sass.huamiangan.ai/">WorkAider AI API 中转站｜首充即送 5 元额度</a></b></p>
+      <p><b>模型绝不掺水，倍率明明白白。</b></p>
+      <p>国内直连，无需翻墙。一个 API 入口，轻松调用 GPT、Claude、Gemini、Grok 四大主流模型系列。</p>
+      <ul>
+        <li>GPT 计费倍率低至 0.08×</li>
+        <li>Claude 缓存命中率高达 99.9%</li>
+      </ul>
+      <p>🎁 首次充值，额外赠送 5 元额度！</p>
+      <p>💬 中转交流 QQ 群：1136186286</p>
+      <p>👉 <a href="https://sass.huamiangan.ai/">https://sass.huamiangan.ai/</a></p>
+    </td>
+  </tr>
+</table>
+
 > <a href="https://dongdongpark.com"><img src="src/assets/img/dongdongpark.png" alt="动动乐园" width="20" align="top"></a> **创作者的最新力作：[动动乐园](https://dongdongpark.com)** · 摄像头体感小游戏，打开浏览器就能玩
 
 [English Version](README.md)
